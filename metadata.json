@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake",
+  "description": "A high-performance neon-themed snake game with smooth canvas rendering and responsive controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
